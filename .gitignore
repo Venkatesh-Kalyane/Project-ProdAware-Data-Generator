@@ -1,0 +1,9 @@
+# Secrets
+.env
+
+# Local SQLite DBs
+*.db
+
+# Python cache
+__pycache__/
+*.pyc
